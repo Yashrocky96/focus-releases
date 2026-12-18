@@ -2,7 +2,7 @@
 
 Wondering where your computer time went? RetroSee is an automatic time tracker for Windows that helps you understand your app and website usage without starting timers or reconstructing the day from memory.
 
-**[Download for Windows](https://github.com/Yashrocky96/focus-releases/releases/latest)** · **[See screenshots and features](https://www.ripplestudios.app/retrosee?utm_source=github&utm_medium=referral&utm_campaign=focus_beta&utm_content=focus_releases_readme_primary)**
+**[Get RetroSee from Microsoft Store](https://apps.microsoft.com/detail/9P194KJK0ZKN)** · **[See screenshots and features](https://www.ripplestudios.app/retrosee?utm_source=github&utm_medium=referral&utm_campaign=focus_beta&utm_content=focus_releases_readme_primary)**
 
 Windows 10/11 · x64 · Free for personal use during beta · No account or card required
 
@@ -24,11 +24,15 @@ Optional external activity categorization runs only when you explicitly enable i
 
 ## Get RetroSee for Windows
 
-[Download the latest Windows release](https://github.com/Yashrocky96/focus-releases/releases/latest), open **Assets**, and run the `.exe` installer. Launch RetroSee to begin building your personal activity history.
+[Install or open RetroSee in Microsoft Store](https://apps.microsoft.com/detail/9P194KJK0ZKN). Microsoft Store delivers updates for this edition.
+
+Already using the direct-download edition? Quit RetroSee from the notification area, then open the Store edition and follow the prompt to move your activity history, Daily Notes, checklist, and settings.
+
+[Browse the GitHub release archive](https://github.com/Yashrocky96/focus-releases/releases) for past release notes and installers.
 
 RetroSee is early beta; bugs and categorization inaccuracies may occur.
 
-### Windows SmartScreen
+### Windows SmartScreen for archived installers
 
 The installer is unsigned, so Windows may show an “unrecognized app” warning. Download only from this official repository.
 
